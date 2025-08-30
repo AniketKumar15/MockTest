@@ -1,0 +1,967 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MockTest Pro</title>
+    <style>
+        :root {
+            --bg: #0b0d10;
+            --card: #12161b;
+            --text: #e9eef4;
+            --muted: #a9b3c1;
+            --brand: #6aa4ff;
+            --brand-2: #8bffb0;
+            --danger: #ff6b6b;
+            --warning: #ffcf5c;
+            --ok: #22c55e;
+            --shadow: 0 10px 30px rgba(0, 0, 0, .35);
+            --radius-xl: 18px;
+            --radius-lg: 14px;
+            --radius: 10px;
+            --transition: 220ms cubic-bezier(.2, .8, .2, 1);
+        }
+
+        [data-theme="light"] {
+            --bg: #f6f7fb;
+            --card: #ffffff;
+            --text: #0d1117;
+            --muted: #5b6574;
+            --brand: #2f6df6;
+            --brand-2: #06c270;
+            --danger: #e11d48;
+            --warning: #ca8a04;
+            --ok: #16a34a;
+            --shadow: 0 10px 30px rgba(2, 6, 23, .12);
+        }
+
+        * {
+            box-sizing: border-box
+        }
+
+        html,
+        body {
+            height: 100%
+        }
+
+        body {
+            margin: 0;
+            background: radial-gradient(1200px 800px at 75% -200px, rgba(106, 164, 255, .25), transparent 60%), var(--bg);
+            color: var(--text);
+            font: 16px/1.6 system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+            background-repeat: no-repeat;
+        }
+
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 20;
+            backdrop-filter: saturate(120%) blur(8px);
+            background: color-mix(in oklab, var(--bg) 85%, transparent);
+            border-bottom: 1px solid color-mix(in oklab, var(--text) 12%, transparent);
+        }
+
+        .nav {
+            max-width: 1100px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 14px 18px;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-weight: 800;
+            letter-spacing: .3px;
+        }
+
+        .logo {
+            width: 36px;
+            height: 36px;
+            border-radius: 10px;
+            background: linear-gradient(135deg, var(--brand), var(--brand-2));
+            box-shadow: 0 8px 20px color-mix(in oklab, var(--brand) 30%, transparent);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 800;
+            color: white;
+        }
+
+        .actions {
+            display: flex;
+            gap: 8px;
+            align-items: center;
+            flex-wrap: wrap
+        }
+
+        .btn {
+            border: 1px solid color-mix(in oklab, var(--text) 14%, transparent);
+            background: color-mix(in oklab, var(--card) 92%, transparent);
+            padding: 9px 14px;
+            color: var(--text);
+            border-radius: 10px;
+            cursor: pointer;
+            transition: transform var(--transition), background var(--transition), border-color var(--transition);
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            text-decoration: none;
+            user-select: none;
+        }
+
+        .btn:hover {
+            transform: translateY(-1px);
+            background: color-mix(in oklab, var(--card) 98%, transparent)
+        }
+
+        .btn.primary {
+            border-color: color-mix(in oklab, var(--brand) 40%, transparent);
+            background: linear-gradient(180deg, color-mix(in oklab, var(--brand) 24%, transparent), transparent);
+        }
+
+        .btn.destructive {
+            border-color: color-mix(in oklab, var(--danger) 40%, transparent)
+        }
+
+        main {
+            max-width: 1100px;
+            margin: 22px auto;
+            padding: 0 18px 40px;
+        }
+
+        /* Tabs */
+        .tabs {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 16px;
+            flex-wrap: wrap
+        }
+
+        .tab {
+            padding: 10px 14px;
+            border-radius: 10px;
+            cursor: pointer;
+            border: 1px solid color-mix(in oklab, var(--text) 12%, transparent);
+            background: var(--card);
+        }
+
+        .tab.active {
+            outline: 2px solid color-mix(in oklab, var(--brand) 50%, transparent)
+        }
+
+        /* Card grid */
+        .grid {
+            display: grid;
+            gap: 18px;
+            grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+        }
+
+        .card {
+            background: var(--card);
+            border: 1px solid color-mix(in oklab, var(--text) 12%, transparent);
+            border-radius: var(--radius-xl);
+            padding: 18px;
+            box-shadow: var(--shadow);
+            transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+            border-color: color-mix(in oklab, var(--brand) 35%, transparent);
+            box-shadow: 0 16px 40px rgba(0, 0, 0, .35)
+        }
+
+        .card h3 {
+            margin: 0 0 6px
+        }
+
+        .meta {
+            color: var(--muted);
+            font-size: 14px;
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap
+        }
+
+        .pill {
+            padding: 4px 8px;
+            border-radius: 999px;
+            border: 1px dashed color-mix(in oklab, var(--text) 15%, transparent);
+            font-size: 12px
+        }
+
+        /* Test view */
+        #testView {
+            display: none
+        }
+
+        .test-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            margin-bottom: 12px
+        }
+
+        .progress-wrap {
+            flex: 1;
+            height: 10px;
+            background: color-mix(in oklab, var(--text) 10%, transparent);
+            border-radius: 999px;
+            overflow: hidden;
+        }
+
+        .progress {
+            height: 10px;
+            width: 0%;
+            background: linear-gradient(90deg, var(--brand), var(--brand-2));
+            transition: width 300ms ease
+        }
+
+        .timer {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 10px 14px;
+            border-radius: 999px;
+            border: 1px solid color-mix(in oklab, var(--text) 15%, transparent);
+            background: var(--card);
+        }
+
+        .timer.warn {
+            border-color: var(--warning)
+        }
+
+        .timer.danger {
+            border-color: var(--danger)
+        }
+
+        .ring {
+            width: 36px;
+            height: 36px;
+        }
+
+        .question-card {
+            background: var(--card);
+            border: 1px solid color-mix(in oklab, var(--text) 12%, transparent);
+            border-radius: var(--radius-xl);
+            padding: 18px;
+            box-shadow: var(--shadow);
+        }
+
+        .q-title {
+            font-weight: 700;
+            margin: 0 0 6px
+        }
+
+        .options {
+            display: grid;
+            gap: 10px;
+            margin-top: 12px
+        }
+
+        .opt {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 12px;
+            border-radius: 12px;
+            cursor: pointer;
+            border: 1px solid color-mix(in oklab, var(--text) 12%, transparent);
+            background: color-mix(in oklab, var(--card) 96%, transparent);
+            transition: transform var(--transition), background var(--transition), border-color var(--transition);
+        }
+
+        .opt:hover {
+            transform: translateY(-1px);
+            background: color-mix(in oklab, var(--card) 99%, transparent)
+        }
+
+        .opt input {
+            accent-color: var(--brand)
+        }
+
+        .bar-actions {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 14px;
+            gap: 10px
+        }
+
+        /* Result & Review */
+        #resultView {
+            display: none
+        }
+
+        .score-card {
+            background: var(--card);
+            border: 1px solid color-mix(in oklab, var(--text) 12%, transparent);
+            border-radius: var(--radius-xl);
+            padding: 20px;
+            box-shadow: var(--shadow);
+        }
+
+        .score {
+            font-size: 32px;
+            font-weight: 900
+        }
+
+        .review {
+            margin-top: 18px;
+            display: grid;
+            gap: 14px
+        }
+
+        .review-item {
+            border: 1px solid color-mix(in oklab, var(--text) 12%, transparent);
+            border-radius: 14px;
+            padding: 14px;
+            background: color-mix(in oklab, var(--card) 98%, transparent)
+        }
+
+        .correct {
+            outline: 2px solid color-mix(in oklab, var(--ok) 55%, transparent)
+        }
+
+        .wrong {
+            outline: 2px solid color-mix(in oklab, var(--danger) 55%, transparent)
+        }
+
+        /* History */
+        #historyView {
+            display: none
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            overflow: hidden;
+            border-radius: 14px;
+            box-shadow: var(--shadow)
+        }
+
+        th,
+        td {
+            padding: 12px 14px;
+            border-bottom: 1px solid color-mix(in oklab, var(--text) 10%, transparent)
+        }
+
+        th {
+            text-align: left;
+            background: color-mix(in oklab, var(--card) 96%, transparent)
+        }
+
+        /* File input */
+        .file {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .file input[type=file] {
+            position: absolute;
+            inset: 0;
+            opacity: 0;
+            cursor: pointer
+        }
+
+        /* Toast */
+        .toast {
+            position: fixed;
+            right: 16px;
+            bottom: 16px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            z-index: 40;
+        }
+
+        .toast-item {
+            background: var(--card);
+            border: 1px solid color-mix(in oklab, var(--text) 12%, transparent);
+            padding: 10px 14px;
+            border-radius: 12px;
+            box-shadow: var(--shadow)
+        }
+
+        .footer-content {
+            text-align: center;
+            padding: 12px 0;
+            border-top: 1px solid color-mix(in oklab, var(--text) 12%, transparent);
+        }
+
+        /* Hints */
+        .hint {
+            color: var(--muted);
+            font-size: 14px
+        }
+
+        .hidden {
+            display: none !important
+        }
+    </style>
+</head>
+
+<body>
+    <!--
+    MockTest Pro – Single-file front-end app
+    Features:
+      • Loads DEFAULT tests from /tests/*.json (configure below)
+      • Import tests (single object or array), persist in localStorage
+      • Delete imported tests
+      • Randomize questions & options per attempt
+      • Timer = 1 min per question, circular ring + color warnings
+      • Progress bar & question count
+      • Pause/Resume
+      • Review answers with correctness highlighting
+      • Result history (localStorage)
+      • Dark/Light mode, remembered
+      • Export ALL (default meta + user tests) as JSON
+
+    JSON Schema (per test file):
+    {
+      "id": "optional-string",        // optional; generated if missing
+      "title": "Mock Test 1",
+      "description": "Basic GK",
+      "questions": [
+        { "q": "Capital of India?", "options": ["Delhi","Mumbai","Kolkata","Chennai"], "answer": 0 }
+      ]
+    }
+
+    NOTE: When running from local filesystem, fetch() may be blocked by CORS.
+    Use a local server (e.g. VS Code Live Server / `python -m http.server`).
+  -->
+
+    <header>
+        <div class="nav">
+            <div class="brand">
+                <div class="logo">M</div> MockTest <span class="hint">Pro</span>
+            </div>
+            <div class="actions">
+                <label class="btn file" title="Import test(s) JSON"><input id="fileInput" type="file"
+                        accept="application/json" />📥 Import</label>
+                <button id="exportBtn" class="btn" title="Export all tests as JSON">📤 Export</button>
+                <button id="historyBtn" class="btn" title="View result history">📊 History</button>
+                <button id="themeBtn" class="btn" title="Toggle theme">🌓 Theme</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Tabs -->
+        <div class="tabs">
+            <div id="tabHome" class="tab active">🏠 Tests</div>
+            <div id="tabHistory" class="tab">📊 Results</div>
+        </div>
+
+        <!-- Home / Tests list -->
+        <section id="homeView">
+            <div class="grid" id="testGrid"></div>
+            <p class="hint" style="margin-top:12px">Tip: You can import a single test object OR an array of tests.</p>
+        </section>
+
+        <!-- Test taking view -->
+        <section id="testView">
+            <div class="test-header">
+                <div style="min-width: 120px; font-weight: 700" id="testName">Test</div>
+                <div class="progress-wrap">
+                    <div class="progress" id="progressBar"></div>
+                </div>
+                <div class="timer" id="timerBox">
+                    <svg class="ring" viewBox="0 0 36 36">
+                        <path d="M18 2 a 16 16 0 1 1 0 32 a 16 16 0 1 1 0 -32" fill="none" stroke="currentColor"
+                            stroke-width="3" opacity=".15" />
+                        <path id="ringActive" d="M18 2 a 16 16 0 1 1 0 32 a 16 16 0 1 1 0 -32" fill="none"
+                            stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-dasharray="100 100"
+                            stroke-dashoffset="0" />
+                    </svg>
+                    <div id="timerText" style="min-width:64px;text-align:right;font-variant-numeric:tabular-nums">00:00
+                    </div>
+                    <button id="pauseBtn" class="btn" style="padding:6px 10px">⏸️</button>
+                </div>
+            </div>
+
+            <div class="question-card">
+                <div class="q-title" id="qTitle"></div>
+                <div class="hint" id="qCounter"></div>
+                <div id="options" class="options"></div>
+                <div class="bar-actions">
+                    <button id="prevBtn" class="btn">⬅️ Prev</button>
+                    <div style="display:flex; gap:8px">
+                        <button id="clearBtn" class="btn">🧹 Clear</button>
+                        <button id="nextBtn" class="btn primary">Next ➡️</button>
+                        <button id="submitBtn" class="btn ok">✅ Submit</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Result + Review -->
+        <section id="resultView">
+            <div class="score-card">
+                <div style="display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap">
+                    <div>
+                        <div style="opacity:.8" id="resultName">Result</div>
+                        <div class="score" id="scoreText">0 / 0</div>
+                        <div class="hint" id="timeUsed"></div>
+                    </div>
+                    <div style="display:flex; gap:8px; align-items:center">
+                        <button id="retryBtn" class="btn">🔁 Retry</button>
+                        <button id="backBtn" class="btn">🏠 Home</button>
+                    </div>
+                </div>
+                <div class="review" id="reviewList"></div>
+            </div>
+        </section>
+
+        <!-- History table -->
+        <section id="historyView">
+            <div class="card">
+                <div
+                    style="display:flex; align-items:center; justify-content:space-between; gap:10px; margin-bottom:10px">
+                    <h3 style="margin:0">Results History</h3>
+                    <button id="clearHistoryBtn" class="btn destructive">🗑️ Clear History</button>
+                </div>
+                <div style="overflow:auto">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Date</th>
+                                <th>Test</th>
+                                <th>Score</th>
+                                <th>Time Used</th>
+                                <th>Questions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="historyTable"></tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>Created with ❤️ by Aniket Kumar</p>
+            <p>&copy; 2025 Mock Test Pro. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <div class="toast" id="toast"></div>
+
+    <script>
+        // ======= Config: Default JSON files =======
+        const DEFAULT_FILES = [
+            'tests/mock1.json',
+            'tests/mock2.json',
+            'tests/mock3.json',
+            'tests/mock4.json',
+            'tests/mock5.json',
+
+        ];
+
+        // ======= State =======
+        let tests = []; // merged default + user
+        let defaultTestsMeta = []; // keep track which are default
+        let userTests = []; // only user-imported
+
+        let current = {
+            test: null,
+            shuffled: null,
+            index: 0,
+            answers: [], // selected option index per question
+            startTs: 0,
+            elapsed: 0, // in seconds when paused
+            totalTime: 0, // seconds
+            timer: null,
+            paused: false
+        };
+
+        // ======= Utilities =======
+        const qs = (s, el = document) => el.querySelector(s);
+        const qsa = (s, el = document) => [...el.querySelectorAll(s)];
+        const toastEl = qs('#toast');
+
+        const uid = () => 't_' + Math.random().toString(36).slice(2) + Date.now().toString(36);
+        const shuffle = (arr) => arr.map(v => [Math.random(), v]).sort((a, b) => a[0] - b[0]).map(x => x[1]);
+
+        const fmtTime = (secs) => {
+            const m = Math.floor(secs / 60).toString().padStart(2, '0');
+            const s = (secs % 60).toString().padStart(2, '0');
+            return `${m}:${s}`;
+        };
+
+        const showToast = (msg) => {
+            const n = document.createElement('div');
+            n.className = 'toast-item';
+            n.textContent = msg;
+            toastEl.appendChild(n);
+            setTimeout(() => { n.style.opacity = '.7' }, 50);
+            setTimeout(() => { n.style.opacity = '0'; n.style.transform = 'translateY(6px)'; }, 2200);
+            setTimeout(() => n.remove(), 2600);
+        };
+
+        const saveLS = (k, v) => localStorage.setItem(k, JSON.stringify(v));
+        const loadLS = (k, d = null) => { try { return JSON.parse(localStorage.getItem(k) || 'null') ?? d } catch { return d } };
+
+        // ======= Theme =======
+        const applyTheme = () => {
+            const theme = loadLS('theme', 'dark');
+            document.body.setAttribute('data-theme', theme);
+        };
+        const toggleTheme = () => {
+            const cur = document.body.getAttribute('data-theme') || 'dark';
+            const next = cur === 'dark' ? 'light' : 'dark';
+            document.body.setAttribute('data-theme', next);
+            saveLS('theme', next);
+        };
+
+        // ======= Data loading =======
+        async function loadDefaultTests() {
+            const loaded = [];
+            for (const path of DEFAULT_FILES) {
+                try {
+                    const res = await fetch(path);
+                    if (!res.ok) throw new Error(res.status);
+                    const data = await res.json();
+                    const normalized = normalizeTest(data, 'default');
+                    loaded.push(normalized);
+                } catch (e) {
+                    console.warn('Failed to load', path, e);
+                }
+            }
+            defaultTestsMeta = loaded.map(t => t.id);
+            return loaded;
+        }
+
+        function normalizeTest(obj, source = 'user') {
+            // Allow either a single test or an array elsewhere
+            const t = { ...obj };
+            t.id = t.id || uid();
+            t.source = source;
+            if (!Array.isArray(t.questions)) t.questions = [];
+            // Normalize each question: ensure options & answer
+            t.questions = t.questions.map(q => ({ ...q, options: [...(q.options || [])], answer: Number(q.answer || 0) }));
+            return t;
+        }
+
+        function renderHome() {
+            const grid = qs('#testGrid');
+            grid.innerHTML = '';
+            tests.forEach((t, idx) => {
+                const card = document.createElement('div');
+                card.className = 'card';
+                card.innerHTML = `
+          <h3>${escapeHtml(t.title || 'Untitled')}</h3>
+          <div class="meta">
+            <span class="pill">${t.questions.length} Qs</span>
+            <span class="pill">${t.questions.length * 1.5} min</span>
+            ${t.source === 'user' ? '<span class="pill">Imported</span>' : ''}
+          </div>
+          <p class="hint" style="margin:8px 0 14px">${escapeHtml(t.description || '')}</p>
+          <div style="display:flex; gap:8px; justify-content:space-between; align-items:center; flex-wrap:wrap">
+            <button class="btn primary" data-action="start">▶️ Start</button>
+            <div style="display:flex; gap:8px">
+              <button class="btn" data-action="preview">👁️ Preview</button>
+              ${t.source === 'user' ? '<button class="btn destructive" data-action="delete">🗑️ Delete</button>' : ''}
+            </div>
+          </div>
+        `;
+                card.querySelector('[data-action="start"]').addEventListener('click', () => startTestById(t.id));
+                card.querySelector('[data-action="preview"]').addEventListener('click', () => previewTest(t));
+                if (t.source === 'user') card.querySelector('[data-action="delete"]').addEventListener('click', () => deleteUserTest(t.id));
+                grid.appendChild(card);
+            });
+        }
+
+        function previewTest(t) {
+            const msg = `${t.title || 'Untitled'}\n\n${t.description || ''}\n\nQuestions:\n- ` + t.questions.map(q => q.q).slice(0, 6).join('\n- ') + (t.questions.length > 6 ? '\n...' : '');
+            alert(msg);
+        }
+
+        function startTestById(id) {
+            const t = tests.find(x => x.id === id);
+            if (!t) return;
+            startTest(t);
+        }
+
+        function startTest(t) {
+            current.test = t;
+            // Build shuffled copy: shuffle questions and also shuffle options for each question
+            const shuffledQs = shuffle(t.questions).map(q => {
+                const optIdx = q.options.map((_, i) => i);
+                const shuffledIdx = shuffle(optIdx);
+                const newOptions = shuffledIdx.map(i => q.options[i]);
+                const newAnswer = shuffledIdx.indexOf(q.answer);
+                return { q: q.q, options: newOptions, answer: newAnswer };
+            });
+            current.shuffled = shuffledQs;
+            current.index = 0;
+            current.answers = Array(shuffledQs.length).fill(null);
+            current.totalTime = shuffledQs.length * 90; // seconds
+            current.elapsed = 0;
+            current.paused = false;
+            current.startTs = Date.now();
+
+            // Switch views
+            showView('test');
+            updateTestHeader();
+            renderQuestion();
+            startTimer();
+            showToast('Test started');
+        }
+
+        function updateTestHeader() {
+            // initialize header state when a test starts
+            try {
+                qs('#testName').textContent = current.test.title || 'Test';
+                qs('#progressBar').style.width = '0%';
+                qs('#timerText').textContent = fmtTime(current.totalTime || 0);
+                const ring = qs('#ringActive');
+                if (ring) {
+                    ring.setAttribute('stroke-dasharray', '100 100');
+                    ring.setAttribute('stroke-dashoffset', '0');
+                }
+                const pbtn = qs('#pauseBtn'); if (pbtn) pbtn.textContent = '⏸️';
+            } catch (e) { console.warn('updateTestHeader error', e) }
+        }
+
+        function renderQuestion() {
+            const qObj = current.shuffled[current.index];
+            qs('#testName').textContent = current.test.title || 'Test';
+            qs('#qTitle').textContent = `Q${current.index + 1}. ${qObj.q}`;
+            qs('#qCounter').textContent = `Question ${current.index + 1} of ${current.shuffled.length}`;
+
+            const optsEl = qs('#options');
+            optsEl.innerHTML = '';
+            qObj.options.forEach((opt, i) => {
+                const id = `opt_${current.index}_${i}`;
+                const label = document.createElement('label');
+                label.className = 'opt';
+                label.innerHTML = `<input type="radio" name="opt" id="${id}" ${current.answers[current.index] === i ? 'checked' : ''}/> <span>${escapeHtml(opt)}</span>`;
+                label.addEventListener('click', (e) => {
+                    if (e.target.tagName !== 'INPUT') label.querySelector('input').checked = true;
+                    current.answers[current.index] = i;
+                    updateProgress();
+                });
+                optsEl.appendChild(label);
+            });
+
+            qs('#prevBtn').disabled = current.index === 0;
+            qs('#nextBtn').disabled = current.index === current.shuffled.length - 1;
+            updateProgress();
+        }
+
+        function updateProgress() {
+            const answered = current.answers.filter(v => v !== null).length;
+            const ratio = (current.index) / (current.shuffled.length - 1 || 1);
+            const fill = Math.round((answered / (current.shuffled.length || 1)) * 100);
+            qs('#progressBar').style.width = `${fill}%`;
+        }
+
+        // Navigation
+        qs('#prevBtn').addEventListener('click', () => { if (current.index > 0) { current.index--; renderQuestion(); } });
+        qs('#nextBtn').addEventListener('click', () => { if (current.index < current.shuffled.length - 1) { current.index++; renderQuestion(); } });
+        qs('#clearBtn').addEventListener('click', () => { current.answers[current.index] = null; renderQuestion(); });
+        qs('#submitBtn').addEventListener('click', () => confirmSubmit());
+
+        function confirmSubmit() {
+            if (!confirm('Submit the test?')) return;
+            endTest();
+        }
+
+        // Timer
+        function startTimer() {
+            stopTimer();
+            tick();
+            current.timer = setInterval(tick, 1000);
+            qs('#pauseBtn').textContent = '⏸️';
+        }
+        function stopTimer() { if (current.timer) { clearInterval(current.timer); current.timer = null; } }
+        function togglePause() {
+            if (current.paused) { // resume
+                current.paused = false;
+                current.startTs = Date.now() - (current.elapsed * 1000);
+                startTimer();
+            } else {
+                current.paused = true;
+                stopTimer();
+            }
+            qs('#pauseBtn').textContent = current.paused ? '▶️' : '⏸️';
+        }
+
+        function tick() {
+            current.elapsed = Math.floor((Date.now() - current.startTs) / 1000);
+            let remain = Math.max(0, current.totalTime - current.elapsed);
+            qs('#timerText').textContent = fmtTime(remain);
+
+            // Circular ring percent
+            const pct = (remain / (current.totalTime || 1));
+            const dash = Math.max(0, Math.round(pct * 100));
+            const ring = qs('#ringActive');
+            ring.setAttribute('stroke-dasharray', `100 100`);
+            ring.setAttribute('stroke-dashoffset', `${100 - dash}`);
+
+            const box = qs('#timerBox');
+            box.classList.remove('warn', 'danger');
+            if (remain <= 60) box.classList.add('danger');
+            else if (remain <= 5 * 60) box.classList.add('warn');
+
+            if (remain === 0) {
+                stopTimer();
+                showToast('Time up! Auto-submitting…');
+                setTimeout(endTest, 300);
+            }
+        }
+
+        // End & Review
+        function endTest() {
+            stopTimer();
+            const used = Math.min(current.elapsed, current.totalTime);
+            const qn = current.shuffled.length;
+            let score = 0;
+            const review = current.shuffled.map((q, i) => {
+                const sel = current.answers[i];
+                const ok = sel === q.answer;
+                if (ok) score++;
+                return { ...q, selected: sel, correct: q.answer };
+            });
+
+            // Save history
+            const rec = { id: uid(), testId: current.test.id, title: current.test.title, score, total: qn, used, ts: Date.now() };
+            const hist = loadLS('history', []);
+            hist.unshift(rec);
+            saveLS('history', hist);
+
+            // Render result view
+            qs('#resultName').textContent = current.test.title || 'Result';
+            qs('#scoreText').textContent = `${score} / ${qn}`;
+            qs('#timeUsed').textContent = `Time used: ${fmtTime(used)} of ${fmtTime(current.totalTime)}`;
+            const reviewList = qs('#reviewList');
+            reviewList.innerHTML = '';
+            review.forEach((item, idx) => {
+                const wrap = document.createElement('div');
+                wrap.className = 'review-item ' + (item.selected === item.correct ? 'correct' : 'wrong');
+                const your = item.selected == null ? '<em>Not answered</em>' : escapeHtml(item.options[item.selected] || '');
+                const good = escapeHtml(item.options[item.correct] || '');
+                wrap.innerHTML = `<div style="font-weight:700; margin-bottom:6px">Q${idx + 1}. ${escapeHtml(item.q)}</div>
+          <div class="hint">Your answer: ${your}</div>
+          <div class="hint">Correct answer: <strong>${good}</strong></div>`;
+                reviewList.appendChild(wrap);
+            });
+
+            showView('result');
+        }
+
+        // Views
+        function showView(which) {
+            const map = { home: ['#homeView'], test: ['#testView'], result: ['#resultView'], history: ['#historyView'] };
+            ['#homeView', '#testView', '#resultView', '#historyView'].forEach(sel => qs(sel).style.display = 'none');
+            map[which].forEach(sel => qs(sel).style.display = 'block');
+            // Tabs state
+            qsa('.tab').forEach(t => t.classList.remove('active'));
+            if (which === 'history') qs('#tabHistory').classList.add('active'); else qs('#tabHome').classList.add('active');
+        }
+
+        // Delete user test
+        function deleteUserTest(id) {
+            if (!confirm('Delete this imported test?')) return;
+            userTests = userTests.filter(t => t.id !== id);
+            saveLS('userTests', userTests);
+            rebuildTests();
+            showToast('Deleted test');
+        }
+
+        // Import/Export
+        qs('#fileInput').addEventListener('change', async (e) => {
+            const file = e.target.files[0];
+            if (!file) return;
+            const text = await file.text();
+            try {
+                const json = JSON.parse(text);
+                const toAdd = Array.isArray(json) ? json.map(j => normalizeTest(j, 'user')) : [normalizeTest(json, 'user')];
+                userTests.push(...toAdd);
+                saveLS('userTests', userTests);
+                rebuildTests();
+                showToast(`Imported ${toAdd.length} test(s)`);
+            } catch (err) {
+                alert('Invalid JSON. Ensure it matches the schema in the code header.');
+            } finally { e.target.value = '' }
+        });
+
+        qs('#exportBtn').addEventListener('click', () => {
+            const pack = { meta: { exportedAt: new Date().toISOString(), defaults: DEFAULT_FILES }, tests: tests };
+            const blob = new Blob([JSON.stringify(pack, null, 2)], { type: 'application/json' });
+            const a = document.createElement('a');
+            a.href = URL.createObjectURL(blob);
+            a.download = 'mocktests-export.json';
+            a.click();
+            URL.revokeObjectURL(a.href);
+        });
+
+        // History UI
+        function renderHistory() {
+            const hist = loadLS('history', []);
+            const tbody = qs('#historyTable');
+            tbody.innerHTML = '';
+            hist.forEach(r => {
+                const tr = document.createElement('tr');
+                const d = new Date(r.ts);
+                tr.innerHTML = `
+          <td>${d.toLocaleString()}</td>
+          <td>${escapeHtml(r.title || '')}</td>
+          <td>${r.score} / ${r.total} (${Math.round((r.score / (r.total || 1)) * 100)}%)</td>
+          <td>${fmtTime(r.used)}</td>
+          <td>${r.total}</td>
+        `;
+                tbody.appendChild(tr);
+            });
+        }
+
+        qs('#historyBtn').addEventListener('click', () => { showView('history'); renderHistory(); });
+        qs('#tabHistory').addEventListener('click', () => { showView('history'); renderHistory(); });
+        qs('#tabHome').addEventListener('click', () => { showView('home'); });
+
+        qs('#clearHistoryBtn').addEventListener('click', () => {
+            if (!confirm('Clear all result history?')) return;
+            saveLS('history', []);
+            renderHistory();
+            showToast('History cleared');
+        });
+
+        // Header buttons
+        qs('#themeBtn').addEventListener('click', toggleTheme);
+        qs('#pauseBtn').addEventListener('click', togglePause);
+
+        // Result buttons
+        qs('#retryBtn').addEventListener('click', () => startTest(current.test));
+        qs('#backBtn').addEventListener('click', () => { showView('home'); renderHome(); });
+
+        // Escape HTML
+        function escapeHtml(s = '') { return s.replace(/[&<>"']/g, m => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;", "'": "&#39;" }[m])); }
+
+        // Build combined list
+        function rebuildTests() {
+            tests = [...loadDefaultsCache, ...userTests];
+            renderHome();
+        }
+
+        // Boot
+        let loadDefaultsCache = [];
+        (async function init() {
+            applyTheme();
+            const defaults = await loadDefaultTests();
+            loadDefaultsCache = defaults;
+            userTests = loadLS('userTests', []);
+            rebuildTests();
+            showView('home');
+        })();
+    </script>
+</body>
+
+</html>

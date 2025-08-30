@@ -1,0 +1,506 @@
+{
+    "title": "NIMCET Computer Awareness Mock Test (50 Questions)",
+    "description": "Computer Awareness section practice for NIMCET",
+    "questions": [
+        {
+            "q": "Which of the following is an input device?",
+            "options": [
+                "Printer",
+                "Monitor",
+                "Keyboard",
+                "Speaker"
+            ],
+            "answer": 2
+        },
+        {
+            "q": "RAM stands for:",
+            "options": [
+                "Read Access Memory",
+                "Random Access Memory",
+                "Read And Modify",
+                "Run Access Memory"
+            ],
+            "answer": 1
+        },
+        {
+            "q": "Which of the following is volatile memory?",
+            "options": [
+                "ROM",
+                "RAM",
+                "Hard Disk",
+                "CD-ROM"
+            ],
+            "answer": 1
+        },
+        {
+            "q": "Which is not an operating system?",
+            "options": [
+                "Linux",
+                "Windows",
+                "Oracle",
+                "MacOS"
+            ],
+            "answer": 2
+        },
+        {
+            "q": "Binary of decimal 10 is:",
+            "options": [
+                "1000",
+                "1010",
+                "1100",
+                "1111"
+            ],
+            "answer": 1
+        },
+        {
+            "q": "The full form of SQL is:",
+            "options": [
+                "Simple Query Language",
+                "Structured Query Language",
+                "Sequential Query Language",
+                "Systematic Query Language"
+            ],
+            "answer": 1
+        },
+        {
+            "q": "HTML is used for:",
+            "options": [
+                "Database",
+                "Web designing",
+                "Programming",
+                "Compiling"
+            ],
+            "answer": 1
+        },
+        {
+            "q": "In binary, 1+1 = ?",
+            "options": [
+                "0",
+                "1",
+                "10",
+                "11"
+            ],
+            "answer": 2
+        },
+        {
+            "q": "Which of the following is not a programming language?",
+            "options": [
+                "Python",
+                "C++",
+                "Oracle",
+                "Java"
+            ],
+            "answer": 2
+        },
+        {
+            "q": "The OSI model has how many layers?",
+            "options": [
+                "5",
+                "6",
+                "7",
+                "8"
+            ],
+            "answer": 2
+        },
+        {
+            "q": "Which data structure is used in recursion?",
+            "options": [
+                "Queue",
+                "Stack",
+                "Array",
+                "Linked List"
+            ],
+            "answer": 1
+        },
+        {
+            "q": "Which memory is permanent?",
+            "options": [
+                "RAM",
+                "ROM",
+                "Cache",
+                "Registers"
+            ],
+            "answer": 1
+        },
+        {
+            "q": "MS Word is an example of:",
+            "options": [
+                "System Software",
+                "Application Software",
+                "Utility Software",
+                "Operating System"
+            ],
+            "answer": 1
+        },
+        {
+            "q": "IP address is used for:",
+            "options": [
+                "Identifying device on network",
+                "Encrypting data",
+                "File storage",
+                "Programming"
+            ],
+            "answer": 0
+        },
+        {
+            "q": "Which protocol is used for web browsing?",
+            "options": [
+                "HTTP",
+                "FTP",
+                "SMTP",
+                "POP3"
+            ],
+            "answer": 0
+        },
+        {
+            "q": "Which device is used to convert digital signals to analog?",
+            "options": [
+                "Switch",
+                "Router",
+                "Modem",
+                "Hub"
+            ],
+            "answer": 2
+        },
+        {
+            "q": "Which key is used to refresh a webpage?",
+            "options": [
+                "F1",
+                "F5",
+                "F12",
+                "Ctrl+R"
+            ],
+            "answer": 1
+        },
+        {
+            "q": "Which company developed Windows OS?",
+            "options": [
+                "Apple",
+                "Microsoft",
+                "IBM",
+                "Google"
+            ],
+            "answer": 1
+        },
+        {
+            "q": "What is the shortcut for copy?",
+            "options": [
+                "Ctrl+C",
+                "Ctrl+V",
+                "Ctrl+X",
+                "Ctrl+Z"
+            ],
+            "answer": 0
+        },
+        {
+            "q": "LAN stands for:",
+            "options": [
+                "Local Area Network",
+                "Large Area Network",
+                "Logical Access Network",
+                "Light Access Node"
+            ],
+            "answer": 0
+        },
+        {
+            "q": "Which of these is an example of cloud storage?",
+            "options": [
+                "Dropbox",
+                "MS Word",
+                "MySQL",
+                "Excel"
+            ],
+            "answer": 0
+        },
+        {
+            "q": "What does URL stand for?",
+            "options": [
+                "Uniform Resource Locator",
+                "Universal Resource Link",
+                "Unified Remote Link",
+                "Uniform Reference Locator"
+            ],
+            "answer": 0
+        },
+        {
+            "q": "Which is an example of open-source OS?",
+            "options": [
+                "Windows",
+                "Linux",
+                "MacOS",
+                "iOS"
+            ],
+            "answer": 1
+        },
+        {
+            "q": "Which one is not an input device?",
+            "options": [
+                "Mouse",
+                "Scanner",
+                "Monitor",
+                "Keyboard"
+            ],
+            "answer": 2
+        },
+        {
+            "q": "What is the base of hexadecimal number system?",
+            "options": [
+                "2",
+                "8",
+                "10",
+                "16"
+            ],
+            "answer": 3
+        },
+        {
+            "q": "The shortcut to paste is:",
+            "options": [
+                "Ctrl+C",
+                "Ctrl+V",
+                "Ctrl+X",
+                "Ctrl+P"
+            ],
+            "answer": 1
+        },
+        {
+            "q": "SMTP is used for:",
+            "options": [
+                "Browsing",
+                "Email",
+                "File Transfer",
+                "Security"
+            ],
+            "answer": 1
+        },
+        {
+            "q": "Which company developed Java?",
+            "options": [
+                "Microsoft",
+                "Sun Microsystems",
+                "IBM",
+                "Apple"
+            ],
+            "answer": 1
+        },
+        {
+            "q": "Which is not a DBMS?",
+            "options": [
+                "MySQL",
+                "Oracle",
+                "MongoDB",
+                "Photoshop"
+            ],
+            "answer": 3
+        },
+        {
+            "q": "Which part of CPU performs calculations?",
+            "options": [
+                "CU",
+                "ALU",
+                "Registers",
+                "Cache"
+            ],
+            "answer": 1
+        },
+        {
+            "q": "Which device is used for backup storage?",
+            "options": [
+                "Pen Drive",
+                "Cache",
+                "RAM",
+                "Registers"
+            ],
+            "answer": 0
+        },
+        {
+            "q": "Which key is used for Help?",
+            "options": [
+                "F1",
+                "F5",
+                "F10",
+                "F12"
+            ],
+            "answer": 0
+        },
+        {
+            "q": "Which protocol is used for file transfer?",
+            "options": [
+                "FTP",
+                "HTTP",
+                "SMTP",
+                "IMAP"
+            ],
+            "answer": 0
+        },
+        {
+            "q": "Which is not an application software?",
+            "options": [
+                "MS Word",
+                "Excel",
+                "Linux",
+                "PowerPoint"
+            ],
+            "answer": 2
+        },
+        {
+            "q": "Which is a programming language?",
+            "options": [
+                "HTML",
+                "HTTP",
+                "C++",
+                "TCP"
+            ],
+            "answer": 2
+        },
+        {
+            "q": "Which part of computer is called brain?",
+            "options": [
+                "RAM",
+                "CPU",
+                "Hard Disk",
+                "Monitor"
+            ],
+            "answer": 1
+        },
+        {
+            "q": "One byte = ? bits",
+            "options": [
+                "4",
+                "8",
+                "16",
+                "32"
+            ],
+            "answer": 1
+        },
+        {
+            "q": "Which one is not a search engine?",
+            "options": [
+                "Google",
+                "Yahoo",
+                "Bing",
+                "Facebook"
+            ],
+            "answer": 3
+        },
+        {
+            "q": "Linux is written in:",
+            "options": [
+                "Python",
+                "Java",
+                "C",
+                "Assembly"
+            ],
+            "answer": 2
+        },
+        {
+            "q": "Which one is not a type of network?",
+            "options": [
+                "LAN",
+                "WAN",
+                "PAN",
+                "CPU"
+            ],
+            "answer": 3
+        },
+        {
+            "q": "What is the binary of 15?",
+            "options": [
+                "1111",
+                "1010",
+                "1100",
+                "1001"
+            ],
+            "answer": 0
+        },
+        {
+            "q": "The shortcut for undo is:",
+            "options": [
+                "Ctrl+C",
+                "Ctrl+X",
+                "Ctrl+Z",
+                "Ctrl+Y"
+            ],
+            "answer": 2
+        },
+        {
+            "q": "Which of these is system software?",
+            "options": [
+                "MS Paint",
+                "Windows",
+                "Excel",
+                "PowerPoint"
+            ],
+            "answer": 1
+        },
+        {
+            "q": "Firewall is used for:",
+            "options": [
+                "Speed",
+                "Security",
+                "Storage",
+                "Processing"
+            ],
+            "answer": 1
+        },
+        {
+            "q": "1 Kilobyte = ? bytes",
+            "options": [
+                "1000",
+                "1024",
+                "512",
+                "256"
+            ],
+            "answer": 1
+        },
+        {
+            "q": "Which of these is not a web browser?",
+            "options": [
+                "Chrome",
+                "Firefox",
+                "Opera",
+                "Linux"
+            ],
+            "answer": 3
+        },
+        {
+            "q": "Which memory is fastest?",
+            "options": [
+                "Cache",
+                "RAM",
+                "ROM",
+                "Hard Disk"
+            ],
+            "answer": 0
+        },
+        {
+            "q": "Which key is used to delete permanently?",
+            "options": [
+                "Shift+Del",
+                "Ctrl+Del",
+                "Alt+Del",
+                "F2"
+            ],
+            "answer": 0
+        },
+        {
+            "q": "Which is not a type of computer virus?",
+            "options": [
+                "Trojan",
+                "Worm",
+                "Spyware",
+                "Python"
+            ],
+            "answer": 3
+        },
+        {
+            "q": "Which language is closest to hardware?",
+            "options": [
+                "Assembly",
+                "C",
+                "Python",
+                "Java"
+            ],
+            "answer": 0
+        }
+    ]
+}

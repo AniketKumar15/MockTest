@@ -1,0 +1,506 @@
+{
+    "title": "NIMCET Logical Reasoning Mock Test (50 Questions)",
+    "description": "Logical reasoning and analytical ability practice for NIMCET",
+    "questions": [
+        {
+            "q": "Find the next number in series: 2, 6, 12, 20, ?",
+            "options": [
+                "28",
+                "30",
+                "32",
+                "34"
+            ],
+            "answer": 0
+        },
+        {
+            "q": "If 'A' means '+', 'B' means '-', 'C' means '×', then 5 A 6 C 2 B 4 = ?",
+            "options": [
+                "22",
+                "18",
+                "20",
+                "12"
+            ],
+            "answer": 1
+        },
+        {
+            "q": "Find the odd one: 3, 5, 7, 9, 11",
+            "options": [
+                "3",
+                "5",
+                "7",
+                "9"
+            ],
+            "answer": 3
+        },
+        {
+            "q": "Which word cannot be formed from the letters of 'COMPUTER'?",
+            "options": [
+                "COME",
+                "TOUR",
+                "MORE",
+                "POEM"
+            ],
+            "answer": 2
+        },
+        {
+            "q": "In a certain code, CAT = DBU, then DOG = ?",
+            "options": [
+                "EHP",
+                "ENP",
+                "EOH",
+                "DPP"
+            ],
+            "answer": 0
+        },
+        {
+            "q": "Rearrange 'LPAEPN' to form a word:",
+            "options": [
+                "APPLE",
+                "PANEL",
+                "PLANE",
+                "NAPE"
+            ],
+            "answer": 0
+        },
+        {
+            "q": "If A is taller than B, B taller than C, C taller than D, who is shortest?",
+            "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "answer": 3
+        },
+        {
+            "q": "Find missing term: ACE, BDF, CEG, ?",
+            "options": [
+                "DFH",
+                "DGH",
+                "DEH",
+                "DHF"
+            ],
+            "answer": 1
+        },
+        {
+            "q": "If 1=5, 2=10, 3=15, then 5=?",
+            "options": [
+                "25",
+                "30",
+                "5",
+                "10"
+            ],
+            "answer": 2
+        },
+        {
+            "q": "Which number replaces the question mark? 3, 6, 12, 24, ?",
+            "options": [
+                "36",
+                "48",
+                "50",
+                "42"
+            ],
+            "answer": 1
+        },
+        {
+            "q": "Clock shows 3:15, angle between hands?",
+            "options": [
+                "37.5°",
+                "30°",
+                "45°",
+                "40°"
+            ],
+            "answer": 0
+        },
+        {
+            "q": "Cube has how many faces?",
+            "options": [
+                "4",
+                "6",
+                "8",
+                "12"
+            ],
+            "answer": 1
+        },
+        {
+            "q": "If all cats are animals, and some animals are dogs, which is true?",
+            "options": [
+                "Some cats are dogs",
+                "All dogs are cats",
+                "All cats are animals",
+                "Some dogs are cats"
+            ],
+            "answer": 2
+        },
+        {
+            "q": "Arrange in order: 42, 24, 84, 48",
+            "options": [
+                "24,42,48,84",
+                "84,48,42,24",
+                "42,48,24,84",
+                "24,48,42,84"
+            ],
+            "answer": 0
+        },
+        {
+            "q": "Odd one: Square, Circle, Triangle, Cube",
+            "options": [
+                "Square",
+                "Circle",
+                "Triangle",
+                "Cube"
+            ],
+            "answer": 3
+        },
+        {
+            "q": "Mother is twice the age of daughter. Daughter is 20. Mother = ?",
+            "options": [
+                "30",
+                "35",
+                "40",
+                "50"
+            ],
+            "answer": 2
+        },
+        {
+            "q": "If SOUTH = 12345, then HOT = ?",
+            "options": [
+                "234",
+                "354",
+                "435",
+                "543"
+            ],
+            "answer": 2
+        },
+        {
+            "q": "Which is different: Red, Blue, Yellow, Apple",
+            "options": [
+                "Red",
+                "Blue",
+                "Yellow",
+                "Apple"
+            ],
+            "answer": 3
+        },
+        {
+            "q": "If 2=6, 3=12, 4=20, then 5=?",
+            "options": [
+                "25",
+                "30",
+                "35",
+                "40"
+            ],
+            "answer": 1
+        },
+        {
+            "q": "If 15th of month is Wednesday, 20th is?",
+            "options": [
+                "Monday",
+                "Tuesday",
+                "Sunday",
+                "Saturday"
+            ],
+            "answer": 3
+        },
+        {
+            "q": "Series: 1, 4, 9, 16, ?",
+            "options": [
+                "20",
+                "22",
+                "25",
+                "30"
+            ],
+            "answer": 2
+        },
+        {
+            "q": "Which one is different? 2, 4, 6, 10, 12",
+            "options": [
+                "2",
+                "6",
+                "10",
+                "12"
+            ],
+            "answer": 2
+        },
+        {
+            "q": "Which direction is opposite of North-East?",
+            "options": [
+                "North-West",
+                "South-East",
+                "South-West",
+                "West"
+            ],
+            "answer": 2
+        },
+        {
+            "q": "If 5+3=28, 6+2=40, 7+1=56, then 8+4=?",
+            "options": [
+                "72",
+                "64",
+                "80",
+                "84"
+            ],
+            "answer": 3
+        },
+        {
+            "q": "Ramu is facing North, turns 90° right, then 180° left. Now facing?",
+            "options": [
+                "North",
+                "South",
+                "East",
+                "West"
+            ],
+            "answer": 3
+        },
+        {
+            "q": "Find odd one: Rose, Lily, Jasmine, Mango",
+            "options": [
+                "Rose",
+                "Lily",
+                "Jasmine",
+                "Mango"
+            ],
+            "answer": 3
+        },
+        {
+            "q": "Mirror image of 12:45 shows?",
+            "options": [
+                "11:15",
+                "12:15",
+                "1:15",
+                "11:45"
+            ],
+            "answer": 0
+        },
+        {
+            "q": "Find next: 2, 5, 10, 17, 26, ?",
+            "options": [
+                "35",
+                "36",
+                "37",
+                "38"
+            ],
+            "answer": 2
+        },
+        {
+            "q": "If CAT=24, DOG=26, then RAT=?",
+            "options": [
+                "36",
+                "38",
+                "40",
+                "42"
+            ],
+            "answer": 1
+        },
+        {
+            "q": "Choose odd: Pen, Pencil, Eraser, Book",
+            "options": [
+                "Pen",
+                "Pencil",
+                "Eraser",
+                "Book"
+            ],
+            "answer": 3
+        },
+        {
+            "q": "Which number is missing? 7, 14, 28, ?, 112",
+            "options": [
+                "42",
+                "56",
+                "48",
+                "36"
+            ],
+            "answer": 1
+        },
+        {
+            "q": "Which is next: Z, X, V, T, ?",
+            "options": [
+                "R",
+                "S",
+                "Q",
+                "U"
+            ],
+            "answer": 0
+        },
+        {
+            "q": "If 2 is coded as 5, 3 as 10, 4 as 17, then 5=?",
+            "options": [
+                "24",
+                "25",
+                "26",
+                "27"
+            ],
+            "answer": 1
+        },
+        {
+            "q": "If 1st January 2000 was Saturday, then 1st January 2001 was?",
+            "options": [
+                "Monday",
+                "Tuesday",
+                "Sunday",
+                "Friday"
+            ],
+            "answer": 2
+        },
+        {
+            "q": "Odd one: Cow, Tiger, Lion, Deer",
+            "options": [
+                "Cow",
+                "Tiger",
+                "Lion",
+                "Deer"
+            ],
+            "answer": 0
+        },
+        {
+            "q": "If Delhi is coded as 73541, then HELD=?",
+            "options": [
+                "4157",
+                "1457",
+                "7541",
+                "5714"
+            ],
+            "answer": 3
+        },
+        {
+            "q": "If 3=18, 4=32, 5=50, then 6=?",
+            "options": [
+                "72",
+                "64",
+                "82",
+                "70"
+            ],
+            "answer": 1
+        },
+        {
+            "q": "Which one is different? 6, 12, 18, 20, 24",
+            "options": [
+                "6",
+                "12",
+                "18",
+                "20"
+            ],
+            "answer": 3
+        },
+        {
+            "q": "Complete: 5, 10, 20, 40, ?",
+            "options": [
+                "60",
+                "70",
+                "80",
+                "100"
+            ],
+            "answer": 2
+        },
+        {
+            "q": "If 2+3=13, 4+2=24, then 3+5=?",
+            "options": [
+                "40",
+                "42",
+                "45",
+                "41"
+            ],
+            "answer": 0
+        },
+        {
+            "q": "If all roses are flowers, and all flowers are plants, then:",
+            "options": [
+                "All roses are plants",
+                "All plants are roses",
+                "Some plants are roses",
+                "No roses are plants"
+            ],
+            "answer": 0
+        },
+        {
+            "q": "What comes next: 11, 13, 17, 19, 23, ?",
+            "options": [
+                "27",
+                "29",
+                "31",
+                "25"
+            ],
+            "answer": 1
+        },
+        {
+            "q": "If 9=81, 8=64, 7=49, then 6=?",
+            "options": [
+                "12",
+                "18",
+                "36",
+                "25"
+            ],
+            "answer": 2
+        },
+        {
+            "q": "Choose different: Apple, Orange, Mango, Potato",
+            "options": [
+                "Apple",
+                "Orange",
+                "Mango",
+                "Potato"
+            ],
+            "answer": 3
+        },
+        {
+            "q": "A man facing North turns right, then again right, then left. Now facing?",
+            "options": [
+                "East",
+                "South",
+                "West",
+                "North"
+            ],
+            "answer": 2
+        },
+        {
+            "q": "If 2 is 4, 3 is 9, 4 is 16, then 5 is?",
+            "options": [
+                "20",
+                "25",
+                "30",
+                "15"
+            ],
+            "answer": 1
+        },
+        {
+            "q": "Odd one: 36, 49, 64, 81, 99",
+            "options": [
+                "36",
+                "49",
+                "81",
+                "99"
+            ],
+            "answer": 3
+        },
+        {
+            "q": "Complete: 2, 3, 5, 7, 11, ?",
+            "options": [
+                "12",
+                "13",
+                "14",
+                "15"
+            ],
+            "answer": 1
+        },
+        {
+            "q": "Which one is different? Circle, Square, Rectangle, Triangle",
+            "options": [
+                "Circle",
+                "Square",
+                "Rectangle",
+                "Triangle"
+            ],
+            "answer": 0
+        },
+        {
+            "q": "If 2=8, 3=18, 4=32, then 6=?",
+            "options": [
+                "64",
+                "72",
+                "84",
+                "96"
+            ],
+            "answer": 1
+        }
+    ]
+}

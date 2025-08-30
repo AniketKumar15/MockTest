@@ -1,0 +1,506 @@
+{
+    "title": "NIMCET Mock Test - Full Length (50 Questions)",
+    "description": "Mathematics, Logical Reasoning, Computer Awareness, and English",
+    "questions": [
+        {
+            "q": "If log10 2 = 0.3010, log10 3 = 0.4771, then log10 6 = ?",
+            "options": [
+                "0.7781",
+                "0.6020",
+                "0.6990",
+                "0.5050"
+            ],
+            "answer": 0
+        },
+        {
+            "q": "The roots of x² - 5x + 6 = 0 are:",
+            "options": [
+                "2 and 3",
+                "3 and 6",
+                "1 and 6",
+                "2 and 6"
+            ],
+            "answer": 0
+        },
+        {
+            "q": "The value of cos²30° + sin²60° is:",
+            "options": [
+                "1",
+                "0.5",
+                "√3/2",
+                "0"
+            ],
+            "answer": 0
+        },
+        {
+            "q": "If the mean of 5 numbers is 18, then their sum is:",
+            "options": [
+                "90",
+                "85",
+                "100",
+                "80"
+            ],
+            "answer": 0
+        },
+        {
+            "q": "The derivative of sin x is:",
+            "options": [
+                "cos x",
+                "-cos x",
+                "-sin x",
+                "sec²x"
+            ],
+            "answer": 0
+        },
+        {
+            "q": "The integral of 1/x dx is:",
+            "options": [
+                "ln|x| + C",
+                "x²/2 + C",
+                "e^x + C",
+                "1/x² + C"
+            ],
+            "answer": 0
+        },
+        {
+            "q": "The value of determinant [[2,1],[3,4]] is:",
+            "options": [
+                "5",
+                "2",
+                "8",
+                "7"
+            ],
+            "answer": 3
+        },
+        {
+            "q": "The solution of 2x = 64 is:",
+            "options": [
+                "32",
+                "64",
+                "6",
+                "2"
+            ],
+            "answer": 2
+        },
+        {
+            "q": "If A = {1,2,3}, number of subsets of A is:",
+            "options": [
+                "6",
+                "8",
+                "9",
+                "7"
+            ],
+            "answer": 1
+        },
+        {
+            "q": "The 10th term of AP: 2, 5, 8,… is:",
+            "options": [
+                "29",
+                "32",
+                "28",
+                "30"
+            ],
+            "answer": 0
+        },
+        {
+            "q": "If 2 dice are rolled, probability of getting sum 7 is:",
+            "options": [
+                "1/6",
+                "1/36",
+                "5/36",
+                "1/12"
+            ],
+            "answer": 0
+        },
+        {
+            "q": "Which of the following is a prime number?",
+            "options": [
+                "91",
+                "87",
+                "97",
+                "93"
+            ],
+            "answer": 2
+        },
+        {
+            "q": "In a right triangle, hypotenuse is 13 and one side is 12. Other side is:",
+            "options": [
+                "5",
+                "7",
+                "9",
+                "11"
+            ],
+            "answer": 0
+        },
+        {
+            "q": "The sum of first 20 natural numbers is:",
+            "options": [
+                "200",
+                "190",
+                "210",
+                "220"
+            ],
+            "answer": 2
+        },
+        {
+            "q": "If tan θ = 3/4, then sec θ = ?",
+            "options": [
+                "5/4",
+                "4/3",
+                "5/3",
+                "3/5"
+            ],
+            "answer": 0
+        },
+        {
+            "q": "The coordinates of centroid of triangle (0,0),(4,0),(0,6) are:",
+            "options": [
+                "(2,3)",
+                "(4,6)",
+                "(1.33,2)",
+                "(2,2)"
+            ],
+            "answer": 2
+        },
+        {
+            "q": "The 5th term of GP: 3, 6, 12,… is:",
+            "options": [
+                "48",
+                "96",
+                "24",
+                "72"
+            ],
+            "answer": 0
+        },
+        {
+            "q": "Limit x→0 (sin x / x) = ?",
+            "options": [
+                "0",
+                "1",
+                "∞",
+                "Not defined"
+            ],
+            "answer": 1
+        },
+        {
+            "q": "The roots of x² + 2x + 1 = 0 are:",
+            "options": [
+                "-1, -1",
+                "1, 1",
+                "-1, 1",
+                "0, 0"
+            ],
+            "answer": 0
+        },
+        {
+            "q": "The range of sin x is:",
+            "options": [
+                "[0,1]",
+                "[-1,1]",
+                "[0,∞)",
+                "(-∞,∞)"
+            ],
+            "answer": 1
+        },
+        {
+            "q": "Find the missing number: 2, 6, 12, 20, ?",
+            "options": [
+                "28",
+                "30",
+                "32",
+                "26"
+            ],
+            "answer": 0
+        },
+        {
+            "q": "If A means +, B means ×, then 5 A 6 B 2 = ?",
+            "options": [
+                "17",
+                "22",
+                "28",
+                "12"
+            ],
+            "answer": 1
+        },
+        {
+            "q": "Find the odd one: 2, 3, 5, 7, 9, 11",
+            "options": [
+                "2",
+                "7",
+                "9",
+                "11"
+            ],
+            "answer": 2
+        },
+        {
+            "q": "Rearrange letters: 'LPAEPN' to form a meaningful word.",
+            "options": [
+                "APPLE",
+                "PANEL",
+                "PEANL",
+                "PALEN"
+            ],
+            "answer": 0
+        },
+        {
+            "q": "In a certain code, CAT = DBU, then DOG = ?",
+            "options": [
+                "EHP",
+                "ENP",
+                "DPP",
+                "EOH"
+            ],
+            "answer": 0
+        },
+        {
+            "q": "Series: 1, 4, 9, 16, ?",
+            "options": [
+                "20",
+                "24",
+                "25",
+                "22"
+            ],
+            "answer": 2
+        },
+        {
+            "q": "If ALL = 25, THEN = 64, what is CAT?",
+            "options": [
+                "24",
+                "40",
+                "45",
+                "50"
+            ],
+            "answer": 1
+        },
+        {
+            "q": "A clock shows 3:15. The angle between hands is:",
+            "options": [
+                "37.5°",
+                "30°",
+                "45°",
+                "40°"
+            ],
+            "answer": 0
+        },
+        {
+            "q": "Find the missing term: ACE, BDF, CEG, ?",
+            "options": [
+                "DFH",
+                "DEH",
+                "DHF",
+                "DGH"
+            ],
+            "answer": 3
+        },
+        {
+            "q": "If A is taller than B, B taller than C, C taller than D, who is shortest?",
+            "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "answer": 3
+        },
+        {
+            "q": "Which data structure is used in recursion?",
+            "options": [
+                "Queue",
+                "Stack",
+                "Array",
+                "Linked List"
+            ],
+            "answer": 1
+        },
+        {
+            "q": "Which of the following is NOT an operating system?",
+            "options": [
+                "Linux",
+                "Windows",
+                "Oracle",
+                "MacOS"
+            ],
+            "answer": 2
+        },
+        {
+            "q": "Binary of 25 is:",
+            "options": [
+                "11011",
+                "11001",
+                "10101",
+                "10011"
+            ],
+            "answer": 1
+        },
+        {
+            "q": "The full form of SQL is:",
+            "options": [
+                "Simple Query Language",
+                "Structured Query Language",
+                "Sequential Query Language",
+                "Systematic Query Language"
+            ],
+            "answer": 1
+        },
+        {
+            "q": "Which of the following is volatile memory?",
+            "options": [
+                "ROM",
+                "Hard Disk",
+                "RAM",
+                "Cache Disk"
+            ],
+            "answer": 2
+        },
+        {
+            "q": "HTML is used for:",
+            "options": [
+                "Web designing",
+                "Database",
+                "Programming",
+                "Compiling"
+            ],
+            "answer": 0
+        },
+        {
+            "q": "Which of the following is not a programming language?",
+            "options": [
+                "Python",
+                "C++",
+                "Oracle",
+                "Java"
+            ],
+            "answer": 2
+        },
+        {
+            "q": "In C, the operator '&&' is:",
+            "options": [
+                "Bitwise AND",
+                "Logical AND",
+                "Relational operator",
+                "Assignment operator"
+            ],
+            "answer": 1
+        },
+        {
+            "q": "The OSI model has how many layers?",
+            "options": [
+                "5",
+                "6",
+                "7",
+                "8"
+            ],
+            "answer": 2
+        },
+        {
+            "q": "Which of the following is not a database?",
+            "options": [
+                "MySQL",
+                "MongoDB",
+                "Python",
+                "Oracle"
+            ],
+            "answer": 2
+        },
+        {
+            "q": "Choose the correct synonym for 'Eloquent':",
+            "options": [
+                "Silent",
+                "Fluent",
+                "Weak",
+                "Harsh"
+            ],
+            "answer": 1
+        },
+        {
+            "q": "Choose the antonym of 'Victory':",
+            "options": [
+                "Success",
+                "Triumph",
+                "Defeat",
+                "Win"
+            ],
+            "answer": 2
+        },
+        {
+            "q": "Fill in the blank: She is fond ___ music.",
+            "options": [
+                "to",
+                "for",
+                "of",
+                "on"
+            ],
+            "answer": 2
+        },
+        {
+            "q": "Identify the error: He is senior than me.",
+            "options": [
+                "He",
+                "is",
+                "senior than",
+                "me"
+            ],
+            "answer": 2
+        },
+        {
+            "q": "Choose the correctly spelled word:",
+            "options": [
+                "Comittee",
+                "Committee",
+                "Committe",
+                "Committie"
+            ],
+            "answer": 1
+        },
+        {
+            "q": "Change into passive voice: She sings a song.",
+            "options": [
+                "A song is sung by her",
+                "A song was sung by her",
+                "A song sung by her",
+                "A song is sings by her"
+            ],
+            "answer": 0
+        },
+        {
+            "q": "Select the one-word substitution: A place where books are kept.",
+            "options": [
+                "Book shop",
+                "Library",
+                "Store",
+                "Museum"
+            ],
+            "answer": 1
+        },
+        {
+            "q": "Fill in the blank: The sun ___ in the east.",
+            "options": [
+                "rise",
+                "rises",
+                "rose",
+                "rising"
+            ],
+            "answer": 1
+        },
+        {
+            "q": "Choose the correct article: He is ___ honest man.",
+            "options": [
+                "a",
+                "an",
+                "the",
+                "no article"
+            ],
+            "answer": 1
+        },
+        {
+            "q": "Choose the correct synonym for 'Obsolete':",
+            "options": [
+                "Modern",
+                "Outdated",
+                "Current",
+                "Recent"
+            ],
+            "answer": 1
+        }
+    ]
+}
